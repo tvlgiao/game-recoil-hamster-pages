@@ -278,8 +278,8 @@ function buildSolid(s,g){
   box(w,.14,.1,0xf2f2f2,cx,s.y1+h*.35,.42,g);box(w,.14,.1,0xf2f2f2,cx,s.y1+h*.75,.42,g)}
  else if(s.t==='bounce'){s.pad=box(w,.2,2.6,0x2fa6f5,cx,s.y2-.1,0,g);box(w+.3,.16,2.9,0xff5a4a,cx,s.y2-.28,0,g);
   [[s.x1+.15,-1.1],[s.x2-.15,-1.1],[s.x1+.15,1.1],[s.x2-.15,1.1]].forEach(([x,z])=>{const lh=s.y2-.35+6;mk(new THREE.CylinderGeometry(.07,.07,lh,8),M(0x2e3445),x,s.y2-.35-lh/2,z,g);foam(x,.1,.1,g)})}
- else if(s.t==='crate'){box(w,h,2.4,0xd8a060,cx,cy,0,g);box(w+.06,.16,2.46,0x9c6a33,cx,s.y2-.08,0,g);box(w+.06,.16,2.46,0x9c6a33,cx,s.y1+.08,0,g);
-  [s.x1+.08,s.x2-.08].forEach(x=>box(.16,h,2.46,0x9c6a33,x,cy,0,g,false));
+ else if(s.t==='crate'){box(w,h,2.4,0xd8a060,cx,cy,0,g);box(w+.06,.2,2.46,0x9c6a33,cx,s.y2-.08,0,g);box(w+.06,.2,2.46,0x9c6a33,cx,s.y1+.08,0,g);
+  [s.x1+.06,s.x2-.06].forEach(x=>box(.16,h-.3,2.47,0x9c6a33,x,cy,0,g,false));
   const p=box(Math.hypot(w,h)*.9,.16,.05,0x9c6a33,cx,cy,1.22,g);p.rotation.z=Math.atan2(h,w)}
  else if(s.t==='cactus'){mk(new THREE.CylinderGeometry((w+.2)/2,(w)/2*.9,.38,16),M(0xd2693f),cx,s.y1+.19,0,g);const ch=h-.5;
   mk(new THREE.CylinderGeometry(w*.42,w*.42,ch,16),M(0x48a95a),cx,s.y1+.38+ch/2,0,g);ball(w*.42,0x48a95a,cx,s.y1+.38+ch,0,g);
